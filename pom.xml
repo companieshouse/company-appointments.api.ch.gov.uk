@@ -23,7 +23,7 @@
         <wiremock.version>3.13.1</wiremock.version>
 
         <!-- CH dependencies (CH internal libraries are managed by ch-dependency-bom) -->
-        <ch-boms.version>0.1.43</ch-boms.version>
+        <ch-boms.version>0.1.46</ch-boms.version>
         <private-api-sdk-java.version>7.2.49</private-api-sdk-java.version>
 
         <skip.integration.tests>false</skip.integration.tests>
