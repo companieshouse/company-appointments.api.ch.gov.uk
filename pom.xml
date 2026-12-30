@@ -14,7 +14,7 @@
     <description>Company Appointments API</description>
 
     <properties>
-        <spring-boot-dependencies.version>4.1.2</spring-boot-dependencies.version>
+        <spring-boot-dependencies.version>4.2.1</spring-boot-dependencies.version>
         <maven-failsafe.version>3.5.4</maven-failsafe.version>
         <maven-build-helper-plugin.version>3.6.1</maven-build-helper-plugin.version>
         <maven-resources-plugin.version>3.3.1</maven-resources-plugin.version>
@@ -23,7 +23,7 @@
         <wiremock.version>3.13.1</wiremock.version>
 
         <!-- CH dependencies (CH internal libraries are managed by ch-dependency-bom) -->
-        <ch-boms.version>0.1.40</ch-boms.version>
+        <ch-boms.version>0.1.43</ch-boms.version>
         <private-api-sdk-java.version>7.2.49</private-api-sdk-java.version>
 
         <skip.integration.tests>false</skip.integration.tests>
@@ -64,6 +64,12 @@
                 <version>${io-cucumber.version}</version>
                 <type>pom</type>
                 <scope>import</scope>
+            </dependency>
+            <!--  CVE-2026-116590 -->
+            <dependency>
+                <groupId>org.xerial.snappy</groupId>
+                <artifactId>snappy-java</artifactId>
+                <version>1.1.10.9</version>
             </dependency>
         </dependencies>
     </dependencyManagement>
